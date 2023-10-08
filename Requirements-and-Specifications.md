@@ -38,13 +38,13 @@ feelings. Finally, users can get an AI-generated message based on their recent d
 | emotion statistics | O | X | O |
 | intuitive calendar view | O | O | O |
 | cute character | O | O | X |
-|  |  |  |  |
+
 
 ## Functional Requirements
 
 ### Use Cases
 
-| goal | <div style="width:800px">To organize your records for the day and generate data to summarize your day</div> |
+|<div style="width:200px"> goal </div>| <div style="width:100%">To organize your records for the day and generate data to summarize your day</div> |
 | --- | --- |
 | primary actor | user who wants to record the day |
 | precondition | user has logged in and has written moments |
@@ -55,7 +55,7 @@ feelings. Finally, users can get an AI-generated message based on their recent d
 | extensions (error scenarios) | None |
 | variations (alternative scenarios) | 2a. If no moments were created during the day, “하루 마무리하기” button will be inactivated and the user cannot press it.<br>3a. They can write their own summary and hashtag, and choose the sentiment of the day, instead of asking the AI to write for them. |
 
-| goal |<div style="width:800px"> to retrospect past emotions</div>  |
+| <div style="width:200px"> goal </div> |<div style="width:100%"> to retrospect past emotions</div>  |
 | --- | --- |
 | primary actor | user who want to retrieve stats |
 | precondition | There must be a previously written record |
