@@ -106,7 +106,7 @@ feelings. Finally, users can get an AI-generated message based on their recent d
 - ***AI response latency***: It shouldn't take longer than 30 seconds for a user to enter a moment and receive a response from the AI.
 
 ## User interface Requirements
-
+[figma](https://www.figma.com/file/BQpD6rMiknUFgE39LgQZBQ/Moment?type=design&node-id=0%3A1&mode=design&t=8O55WNhd2SbNtOFI-1)
 ### Calendar Screen
 <img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/3746a249-0baa-4bc9-9544-e977fbb265b3" width="50%"/>
 
