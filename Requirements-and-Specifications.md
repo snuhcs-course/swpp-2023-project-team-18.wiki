@@ -108,28 +108,28 @@ feelings. Finally, users can get an AI-generated message based on their recent d
 ## User interface Requirements
 [figma](https://www.figma.com/file/BQpD6rMiknUFgE39LgQZBQ/Moment?type=design&node-id=0%3A1&mode=design&t=8O55WNhd2SbNtOFI-1)
 ### Calendar Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/3746a249-0baa-4bc9-9544-e977fbb265b3" width="50%"/>
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/3746a249-0baa-4bc9-9544-e977fbb265b3" width="80%"/>
 
 ### Menu Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/d9218b86-059e-4841-ba21-61a07415b55c" width="50%"/>
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/d9218b86-059e-4841-ba21-61a07415b55c" width="100%"/>
 
 ### Statistics Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/63eaf403-3447-47e0-b236-d17322431b8b" width="50%"/>
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/63eaf403-3447-47e0-b236-d17322431b8b" width="100%"/>
 
 ### Moment Writing Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/1a04ccd3-03de-44e9-afd4-a6e2bd8411d8" width="50%"/>
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/1a04ccd3-03de-44e9-afd4-a6e2bd8411d8" width="100%"/>
 
 ### Finish Day Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/2d0cb710-2b34-40c2-9fda-290acc7f4153" width="50%"/>
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/2d0cb710-2b34-40c2-9fda-290acc7f4153" width="100%"/>
 
 ### Login Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/21fb9913-8e07-48ac-8fb2-8db9e10db694" width="50%"/>
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/21fb9913-8e07-48ac-8fb2-8db9e10db694" width="100%"/>
 
 ### Settings Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/219e3708-770b-420e-aea9-f4eeebfdf94c" width="50%"/>
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/219e3708-770b-420e-aea9-f4eeebfdf94c" width="100%"/>
 
 ### No Internet Connection Screen
 <img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/245679f8-f1c4-45eb-8f6d-0848c7dda6f8" width="50%"/>
 
 ### Search Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/fe03ddf1-69ac-43e4-a3bd-e5670eea5a81" width="50%"/>
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/assets/85988844/fe03ddf1-69ac-43e4-a3bd-e5670eea5a81" width="100%"/>
