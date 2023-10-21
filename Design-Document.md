@@ -45,6 +45,8 @@ _The classes associated with MainActivity also use values provided by Authentica
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/frontend-main.drawio.png)
 
 ### Backend
+_Omitted the model relations part. Refer to the E-R diagram for model relations._  
+_Completed classes are colored red._
 ![backend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/backend.drawio.png)
 
 ### Database
