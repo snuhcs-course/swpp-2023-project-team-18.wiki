@@ -3,7 +3,7 @@
 ## Document Revision History
 v1 10/08 First submission  
 v2 10/21 Revise API structure, backend class diagram, and frontend class diagram  
-v3 11/5 Revise API, backend class diagram, front diagram. Add testing plans
+v3 11/5 Revise API structure, backend class diagram, front diagram. Add testing plans
 
 ## System Architecture
 
@@ -37,10 +37,13 @@ v3 11/5 Revise API, backend class diagram, front diagram. Add testing plans
 ### Frontend
 This is whole class diagram on our project.
 
+#### Blueprint
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_frontend_class_diagram.png)
 
+#### Login Register View Structure
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Login_register_final.drawio.png) 
 
+#### Write View structure
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Writeview_final.drawio.png)
 
 
