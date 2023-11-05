@@ -41,6 +41,9 @@ This is whole class diagram on our project.
 
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Login_register_final.drawio.png) 
 
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Writeview_final.drawio.png)
+
+
 ### Backend
 _Omitted the model relations part. Refer to the E-R diagram for model relations._  
 _Completed classes are colored red._
