@@ -54,7 +54,7 @@ _Completed classes are colored red._
 ![backend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_frontend_class_diagram.png)
 
 ### Database
-![er_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_backend_class_diagram.png)
+![er_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/er.drawio.png)
 
 ## External Libraries
 |Library|Description|
