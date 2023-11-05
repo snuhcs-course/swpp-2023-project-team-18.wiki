@@ -20,7 +20,7 @@ v3 11/5 Revise API structure, backend class diagram, front diagram. Add testing 
 | /api/user/token/refresh | get new token |  |  |  |
 | /api/user/info | read user information |  | update user nickname |  |
 | /api/writing/moments/ | get moments of a certain time period | save a moment and get AI response |  |  |
-| /api/day-completion/ |  | create a story instance(no new moments are allowed after this) |  |  |
+| /api/writing/day-completion/ |  | create a story instance(no new moments are allowed after this) |  |  |
 | /api/writing/stories/ | get stories of a certain time period | save a story’s title and content |  | Delete Certain day story (ONLY FOR DEVELOPMENT)  |
 | /api/writing/ai-story/ | get AI-generated story based on moments |  |  |  |
 | /api/writing/score/ |  | save a score of a day |  |  |
