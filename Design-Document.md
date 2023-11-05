@@ -12,30 +12,25 @@ v3 11/5 Revise API, backend class diagram, front diagram. Add testing plans
 
 ## API
 
-
-| API | GET | POST | PUT |
-| --- | --- | --- | --- |
-| /user/login |  | login |  |
-| /user/register |  | register |  |
-| /logout |  | logout |  |
-| /user/info | get user information |  | change nickname |
-| /refresh | get new token |  |  |
-| /moments | get moments of a certain time period |  |  |
-| /moment |  | save a moment and get AI response |  |
-| /day-completion |  | create a story instance(no new moments are allowed after this) |  |
-| /stories | get stories of a certain time period |  |  |
-| /ai-story |  | get AI-generated story based on moments |  |
-| /story |  | save a story’s title and content |  |
-| /score |  | save a score of a day |  |
-| /hashtags | get hashtags of a certain time period | save hashtags of a day |  |
-| /emotions | get emotions of a certain time period |  |  |
-| /emotion |  | save an emotion of a day |  |
-| /search/content | get stories and moments based on string match |  |  |
-| /search/hashtag | get stories and moments with a certain hashtag |  |  |
-| /search/emotion | get stories and moments with a certain emotion |  |  |
-| /search/hashtag-autocomplete | get hashtags based on string match |  |  |
-| /nudge | get a nudge for a certain day |  |  |
-
+| API | GET | POST | PUT | DELETE |
+| --- | --- | --- | --- | --- |
+| /api/user/register |  | register |  |  |
+| /api/user/login |  | login |  |  |
+| /api/user/token/verify |  | verify token |  |  |
+| /api/user/token/refresh | get new token |  |  |  |
+| /api/user/info | read user information |  | update user nickname |  |
+| /api/writing/moments/ | get moments of a certain time period | save a moment and get AI response |  |  |
+| /api/day-completion/ |  | create a story instance(no new moments are allowed after this) |  |  |
+| /api/writing/stories/ | get stories of a certain time period | save a story’s title and content |  | Delete Certain day story (ONLY FOR DEVELOPMENT)  |
+| /api/writing/ai-story/ | get AI-generated story based on moments |  |  |  |
+| /api/writing/score/ |  | save a score of a day |  |  |
+| /api/writing/hashtags/ | get hashtags of a certain time period | save hashtags of a day |  |  |
+| /api/writing/emotions/ | get emotions of a certain time period | save an emotion of a day |  |  |
+| /api/search/content | get stories and moments based on string match |  |  |  |
+| /api/search/hashtag | get stories and moments with a certain hashtag |  |  |  |
+| /api/search/emotion | get stories and moments with a certain emotion |  |  |  |
+| /api/search/hashtag-autocomplete | get hashtags based on string match |  |  |  |
+| /api/nudge | get a nudge for a certain day |  |  |  |
 
 ## Class diagram
 
