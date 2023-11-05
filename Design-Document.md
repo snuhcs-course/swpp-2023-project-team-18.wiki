@@ -41,19 +41,19 @@ This is whole class diagram on our project.
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Full_classdiagram.drawio.png)
 
 #### Login-Register view simple structure
-_Omitted the state, viewModelFactory and other unnecessary class_
+_Omitted the state, ViewModelFactory and other unnecessary class_
 
-![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Login_register_final.drawio.png) 
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_LoginRegisterView_final.drawio.png) 
 
 #### Write view simple structure
-_Omitted the state, viewModelFactory and other unnecessary class_
+_Omitted the state, ViewModelFactory and other unnecessary class_
 
-![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Writeview_final.drawio.png)
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_WriteView_final.drawio.png)
 
 #### Month view simple structure
-_Omitted the state, viewModelFactory and other unnecessary class_
+_Omitted the state, ViewModelFactory and other unnecessary class_
 
-![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Monthview.drawio.png)
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_MonthView_final.drawio.png)
 
 ### Backend
 _Omitted the model relations part. Refer to the E-R diagram for model relations._  
