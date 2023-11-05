@@ -40,12 +40,14 @@ This is whole class diagram on our project.
 #### Blueprint
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_frontend_class_diagram.png)
 
-#### Login Register View Structure
+#### Login Register View simple Structure
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Login_register_final.drawio.png) 
 
-#### Write View structure
+#### Write View simple  structure
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Writeview_final.drawio.png)
 
+#### Month View simple structure
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_MonthView.drawio.png)
 
 ### Backend
 _Omitted the model relations part. Refer to the E-R diagram for model relations._  
