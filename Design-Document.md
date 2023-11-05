@@ -40,13 +40,9 @@ v3 11/5 Revise API, backend class diagram, front diagram. Add testing plans
 ## Class diagram
 
 ### Frontend
-- Authentication (Login & Register)
-![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/frontend-auth.drawio.png)
+This is whole class diagram on our project.
 
-- Main  
-_The classes associated with MainActivity also use values provided by AuthenticationRepository._
-
-![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_frontend_class_diagram.png)
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_backend_class_diagram.png)
 
 ### Backend
 _Omitted the model relations part. Refer to the E-R diagram for model relations._  
