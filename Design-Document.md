@@ -40,15 +40,15 @@ This is whole class diagram on our project.
 #### Blueprint
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_frontend_class_diagram.png)
 
-#### Login Register View simple Structure
+#### Login-Register view simple structure
 _Ommitted the state, viewModelFactory and other unnecessary class_
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Login_register_final.drawio.png) 
 
-#### Write View simple  structure
+#### Write view simple structure
 _Ommitted the state, viewModelFactory and other unnecessary class_
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Writeview_final.drawio.png)
 
-#### Month View simple structure
+#### Month view simple structure
 _Ommitted the state, viewModelFactory and other unnecessary class_
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Monthview.drawio.png)
 
