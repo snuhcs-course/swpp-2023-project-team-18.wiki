@@ -3,6 +3,7 @@
 ## Document  Revision History
 
 v1 10/08 First submission
+v2 11/07 Update user stories
 
 ## Project Abstract
 
@@ -68,36 +69,31 @@ feelings. Finally, users can get an AI-generated message based on their recent d
 
 ### User Stories
 
-- As a registered user, I can access my data properly, so that I can record moments and see previous journey.
-    - Scenario: Access user’s diary data
-    - Given that user give proper id and password
-    - When user has run this application
-    - Then user can get view data from server and can be able to see contents
-- As an avid recorder user, I can write about daily events, thoughts, and emotions, so that I can remember them days after.
-    - Scenario: Written moments should be properly saved and displayed in the “write tab”
-    - Given that the user logged in, previously wrote down two moments, and wrote one moment more
-    - When the user finished writing the moment
-    - Then the user should be able to see three moments in the “write tab”
 - As a user who is not accustomed to writing a diary, I can jot down moments (short memos) anytime I want, so that I can start writing a story (long summarized diary) from very short form.
-    - Scenario: Writing a  story.
-    - Given the user has written moments and pressed “하루 마무리하기” button, and writes diary
+    - Scenario: The user wants to write a diary based on their “moments”.
+    - Given that the user has written moments and pressed “하루 마무리하기” button, and written diary with the aid of the AI
     - When the user saves the diary
     - Then the diary should be saved.
 - As a user who wants to get warm encouragement from others about what I have written, I can get reaction from the AI about my moments (short memos), so that I can feel comfort and supported.
     - Scenario: The user wants to write a short message and get the corresponding response.
-    - Given that the user is logged in and my phone is connected to internet
-    - when the user clicks a 'write' icon, write their moment and click the ‘complete’ button
-    - then they will be given appropriate emotional responses from the service.
+    - Given that the user is logged in and their phone is connected to internet
+    - When the user clicks a 'add' icon, writes moments and clicks the ‘submit’ button
+    - Then the user will be given appropriate emotional responses from the service.
 - As a user who wants to summarize my past few weeks, I can get statistics of my emotions or hash tags from my stories (long summarized diary), so that I can get a brief view of them intuitively.
-    - Scenario: Statistics should be correctly displayed.
+    - Scenario: The user wants to observe how emotions have changed in the past.
     - Given the user has navigated to statistics tab
-    - When the user selects “this month” option
-    - Then the user can see statistics of this month
-- As a user who wants to get emotional support about things I am going through, I can get a nudge(Al’s message based on moments of last few days) when I turn on the application, so that I can feel emotional support.
-    - Scenario: A nudge should be correctly displayed.
+    - When the user selects period option
+    - Then the user can see statistics of corresponding period
+- As a user who wants to get emotional support about things I am going through, I can get a nudge (Al’s message based on moments of last few days) when I turn on the application, so that I can feel emotional support.
+    - Scenario: The user wants to hear warm words based on the diary written so far.
     - Given the user has written moments in last few days
     - When the user turns on the application for the first time during the day
     - Then the user can see the message displayed
+- As a user who wants to retrospect past records, I can get relevant diaries by searching, so that I can access appropriate records
+    - Scenario: The user wants to find past diaries with tags.
+    - Given the user has searched with a hashtag query and used autocompletion to select a hashtag
+    - When the user presses the search button
+    - Then the user can see matching diaries
     
 
 ## Non-functional Requirements
