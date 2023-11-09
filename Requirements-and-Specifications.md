@@ -3,7 +3,7 @@
 ## Document  Revision History
 
 v1 10/08 First submission  
-v2 11/07 Update user stories
+v2 11/07 Update user stories  
 v3 11/09 Remove a user story on search feature and add a user story on calendar 
 
 ## Project Abstract
@@ -68,7 +68,7 @@ feelings. Finally, users can get an AI-generated message based on their recent d
 | extensions (error scenario) | 3a. nothing to show in the stats page<br>3a.1 only maintain the structure of the page, and make the elements such as graphs blank |
 | variations (alternative scenarios) | None |
 
-### User Stories
+### User Stories - Final
 
 - As a user who is not accustomed to writing a diary, I can jot down moments (short memos) anytime I want, so that I can start writing a story (long summarized diary) from very short form.
     - Scenario: The user wants to write a diary based on their “moments”.
