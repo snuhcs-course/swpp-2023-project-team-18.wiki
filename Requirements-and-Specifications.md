@@ -4,6 +4,7 @@
 
 v1 10/08 First submission  
 v2 11/07 Update user stories
+v3 11/09 Remove a user story on search feature and add a user story on calendar 
 
 ## Project Abstract
 
@@ -89,11 +90,11 @@ feelings. Finally, users can get an AI-generated message based on their recent d
     - Given the user has written moments in last few days
     - When the user turns on the application for the first time during the day
     - Then the user can see the message displayed
-- As a user who wants to retrospect past records, I can get relevant diaries by searching, so that I can access appropriate records
-    - Scenario: The user wants to find past diaries with tags.
-    - Given the user has searched with a hashtag query and used autocompletion to select a hashtag
-    - When the user presses the search button
-    - Then the user can see matching diaries
+- As a user who wants to restropect past records, I can navigate through past diaries so that I can access appropriate records.
+    - Scenario: The user wants to find past diaries.
+    - Given the user has written diaries in the past
+    - When the user presses the selected day in the calendar
+    - Then the user can see a diary written on the selected day.
     
 
 ## Non-functional Requirements
