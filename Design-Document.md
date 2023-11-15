@@ -3,7 +3,7 @@
 ## Document Revision History
 v1 10/08 First submission  
 v2 10/21 Revise API structure, backend class diagram, and frontend class diagram  
-v3 11/5 Revise API structure, backend class diagram, front diagram. Add testing plans
+v3 11/5 Revise API structure, backend class diagram, front diagram. Add testing plans  
 v4 11/15 Add a user test plan
 
 ## System Architecture
