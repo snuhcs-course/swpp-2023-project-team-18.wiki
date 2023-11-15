@@ -4,6 +4,7 @@
 v1 10/08 First submission  
 v2 10/21 Revise API structure, backend class diagram, and frontend class diagram  
 v3 11/5 Revise API structure, backend class diagram, front diagram. Add testing plans
+v4 11/15 Add a user test plan
 
 ## System Architecture
 
@@ -86,3 +87,9 @@ _Completed classes are colored red._
 - **Test range**
     - Frontend : Login, Register, Moment write, Transition between activities and fragments, Button and textfields.
     - Backend : API calls
+
+### **User Test** ###
+
+- **Objective:** To check increase in the number of diaries written by users in a given period after using this application
+- **Method:** Survey
+- **Goal:** over 30% of increase rate
