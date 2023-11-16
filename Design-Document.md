@@ -5,7 +5,8 @@ v1 10/08 First submission
 v2 10/21 Revise API structure, backend class diagram, and frontend class diagram  
 v3 11/5 Revise API structure, backend class diagram, front diagram. Add testing plans  
 v4 11/15 Add a user test plan  
-v5 11/16 Update external libraries - TagCloud & Jamo
+v5 11/16 Update external libraries - TagCloud & Jamo  
+v6 11/16 Update API URIs to match current status - remove API for emotion search & change hashtag and content search URIs to plural
 
 ## System Architecture
 
@@ -28,9 +29,8 @@ v5 11/16 Update external libraries - TagCloud & Jamo
 | /api/writing/score/ |  | save a score of a day |  |  |
 | /api/writing/hashtags/ | get hashtags of a certain time period | save hashtags of a day |  |  |
 | /api/writing/emotions/ | get emotions of a certain time period | save an emotion of a day |  |  |
-| /api/search/content | get stories and moments based on string match |  |  |  |
-| /api/search/hashtag | get stories and moments with a certain hashtag |  |  |  |
-| /api/search/emotion | get stories and moments with a certain emotion |  |  |  |
+| /api/search/contents | get stories and moments based on string match |  |  |  |
+| /api/search/hashtags | get stories and moments with a certain hashtag |  |  |  |
 | /api/search/hashtag-autocomplete | get hashtags based on string match |  |  |  |
 | /api/nudge | get a nudge for a certain day |  |  |  |
 
