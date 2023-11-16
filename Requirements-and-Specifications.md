@@ -4,7 +4,8 @@
 
 v1 10/08 First submission  
 v2 11/07 Update user stories  
-v3 11/09 Remove a user story on search feature and add a user story on calendar 
+v3 11/09 Remove a user story on search feature and add a user story on calendar  
+v4 11/16 Update a user story on nudge feature - add "word" intermittently
 
 ## Project Abstract
 
@@ -85,11 +86,11 @@ feelings. Finally, users can get an AI-generated message based on their recent d
     - Given the user has navigated to statistics tab
     - When the user selects period option
     - Then the user can see statistics of corresponding period
-- As a user who wants to get emotional support about things I am going through, I can get a nudge (Al’s message based on moments of last few days) when I turn on the application, so that I can feel emotional support.
+- As a user who wants to get emotional support about things I am going through, I can get a nudge intermittenly (Al’s message based on stories of last few days) when I turn on the application, so that I can feel emotional support.
     - Scenario: The user wants to hear warm words based on the diary written so far.
     - Given the user has written moments in last few days
     - When the user turns on the application for the first time during the day
-    - Then the user can see the message displayed
+    - Then the user may see the message displayed.
 - As a user who wants to restropect past records, I can navigate through past diaries so that I can access appropriate records.
     - Scenario: The user wants to find past diaries.
     - Given the user has written diaries in the past
