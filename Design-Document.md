@@ -5,7 +5,7 @@ v1 10/08 First submission
 v2 10/21 Revise API structure, backend class diagram, and frontend class diagram  
 v3 11/5 Revise API structure, backend class diagram, front diagram. Add testing plans  
 v4 11/15 Add a user test plan  
-v5 11/16 Update external libraries(TagCloud & Jamo). Update API URIs to match current status (remove API for emotion search & change hashtag and content search URIs to plural)
+v5 11/16 Update external libraries (TagCloud & Jamo). Update API URIs to match current status (remove API for emotion search & change hashtag and content search URIs to plural). Update user test plan by adding more specific details.
 
 ## System Architecture
 
@@ -92,6 +92,14 @@ _Completed classes are colored red._
 
 ### **User Test** ###
 
-- **Objective:** To check increase in the number of diaries written by users in a given period after using this application
-- **Method:** Survey
+- **Objective:** To check the increase in the number and quality of diary writing experiences after using this application
+- **Method:** Deployment study of 1 week (excluding weekends)
+    - 1 short pretest survey measuring the frequency of diary writings before the use of application
+    - 1 short survey after a week of application usage. 
+    - Compares the results of the first and second survey for each individual
+- **Survey questions**
+    - Self-rating on diary usage (the number of diaries written in a week rated in the first and second survey)
+    - Usefulness of the app (rated with 5 point Likert scale in the second survey)
+    - User satisfaction with AI responses (rated with 5 point Likert scale in the second survey)
+    - User satisfaction with nudges (rated with 5 point Likert scale in the second survey)
 - **Goal:** over 30% of increase rate
