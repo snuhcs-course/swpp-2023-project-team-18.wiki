@@ -86,9 +86,9 @@ feelings. Finally, users can get an AI-generated message based on their recent d
     - Given the user has navigated to statistics tab
     - When the user selects period option
     - Then the user can see statistics of corresponding period
-- As a user who wants to get emotional support about things I am going through, I can get a nudge intermittenly (Al’s message based on stories of last few days) when I turn on the application, so that I can feel emotional support.
+- As a user who wants to get emotional support about things I am going through, I can get a nudge intermittently (Al’s message based on stories of last few days) when I turn on the application, so that I can feel emotional support.
     - Scenario: The user wants to hear warm words based on the diary written so far.
-    - Given the user has written moments in last few days
+    - Given the user has written stories in last few days
     - When the user turns on the application for the first time during the day
     - Then the user may see the message displayed.
 - As a user who wants to restropect past records, I can navigate through past diaries so that I can access appropriate records.
