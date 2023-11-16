@@ -4,7 +4,8 @@
 v1 10/08 First submission  
 v2 10/21 Revise API structure, backend class diagram, and frontend class diagram  
 v3 11/5 Revise API structure, backend class diagram, front diagram. Add testing plans  
-v4 11/15 Add a user test plan
+v4 11/15 Add a user test plan  
+v5 11/16 Update external libraries - TagCloud & Jamo
 
 ## System Architecture
 
@@ -68,9 +69,11 @@ _Completed classes are colored red._
 |Library|Description|
 | --- |  --- |
 |[MPAndroidChart](https://github.com/PhilJay/MPAndroidChart#)| Graph library |
-|[AndroidWordCloud](https://github.com/alhazmy13/AndroidWordCloud#)| Word cloud library |
+|[TagCloud](https://github.com/oleksandrbalan/tagcloud#)| Word cloud library |
 |[Calendar](https://github.com/kizitonwose/Calendar#)| Calendar library |
 |[OpenAI](https://platform.openai.com/docs/introduction)| LLM API |
+|[Jamo](https://pypi.org/project/jamo#)| Hangul decomposition |
+
 
 
 ## Testing Plan
