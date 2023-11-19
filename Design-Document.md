@@ -42,24 +42,24 @@ This is whole class diagram on our project.
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Full_classdiagram.drawio.png)
 
 #### Login-Register view simple structure
-_Omitted the state, ViewModelFactory and other unnecessary class_
+_Omitted UI states, ViewModelFactory and other unnecessary classes_
 
-![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_LoginRegisterView_final.drawio.png) 
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/LoginRegisterView%20(4).drawio.png) 
 
 #### Write view simple structure
-_Omitted the state, ViewModelFactory and other unnecessary class_
+_Omitted UI states, ViewModelFactory and other unnecessary classes_
 
-![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_WriteView_final.drawio.png)
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/WriteView%20(4).drawio.png)
 
 #### Month view simple structure
-_Omitted the state, ViewModelFactory and other unnecessary class_
+_Omitted UI states, ViewModelFactory and other unnecessary classes_
 
-![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_MonthView_final.drawio.png)
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/MonthView%20(4).drawio.png)
 
 ### Backend
 _Omitted the model relations part. Refer to the E-R diagram for model relations._  
 _Completed classes are colored red._
-![backend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_backend_class_diagram.png)
+![backend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/backend%20(4).drawio.png)
 
 ### Database
 ![er_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/er.drawio.png)
