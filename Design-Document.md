@@ -5,7 +5,7 @@ v1 10/08 First submission
 v2 10/21 Revise API structure, backend class diagram, and frontend class diagram  
 v3 11/5 Revise API structure, backend class diagram, front diagram. Add testing plans  
 v4 11/15 Add a user test plan  
-v5 11/16 Update external libraries (TagCloud & Jamo). Update API URIs to match current status (remove API for emotion search & change hashtag and content search URIs to plural). Update user test plan by adding more specific details.
+v5 11/16 Update external libraries (TagCloud & Jamo). Update API URIs to match current status (remove API for emotion search & change hashtag and content search URIs to plural). Update user test plan by adding more specific details.  
 v6 11/19 Update all class diagrams. 
 
 ## System Architecture
