@@ -92,7 +92,7 @@ _Completed classes are colored red._
 - **Coverage Goal:**
     - Backend : > 80%
 - **Test range**
-    - Frontend : Authentication, diary, calendar, statistics
+    - Frontend : Visibility, operations, and contents of buttons and text fields 
     - Backend : API calls
 
 ### **User Test** ###
