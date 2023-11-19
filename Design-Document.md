@@ -40,7 +40,7 @@ v6 11/19 Update all class diagrams.
 This is whole class diagram on our project.
 
 #### Blueprint
-![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/Iter3_Full_classdiagram.drawio.png)
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/frontend%20(4).drawio.png)
 
 #### Login-Register view simple structure
 _Omitted UI states, ViewModelFactory and other unnecessary classes_
