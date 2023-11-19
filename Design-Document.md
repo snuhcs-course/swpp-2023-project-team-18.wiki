@@ -54,7 +54,12 @@ _Omitted UI states, ViewModelFactory and other unnecessary classes_
 #### Month view simple structure
 _Omitted UI states, ViewModelFactory and other unnecessary classes_
 
-![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/MonthView%20(4).drawio.png)
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/MonthView%20(4).drawio.png)  
+
+#### Search view simple structure
+_Omitted UI states, ViewModelFactory and other unnecessary classes_
+
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/SearchView%20(4).drawio.png)
 
 ### Backend
 _Omitted the model relations part. Refer to the E-R diagram for model relations._  
