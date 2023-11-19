@@ -6,6 +6,7 @@ v1 10/08 First submission
 v2 11/07 Update user stories  
 v3 11/09 Remove a user story on search feature and add a user story on calendar  
 v4 11/16 Update a user story on nudge feature - add a word "intermittently"
+v5 11/19 Update Statistics and Search screen. Add Nudge screen.
 
 ## Project Abstract
 
@@ -128,3 +129,6 @@ feelings. Finally, users can get an AI-generated message based on their recent d
 
 ### Search Screen
 <img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/SearchView.png" width="100%"/>
+
+### Nudge Screen
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/NudgeView.png" width="50%"/>
