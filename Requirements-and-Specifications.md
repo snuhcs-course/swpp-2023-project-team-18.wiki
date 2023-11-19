@@ -126,8 +126,5 @@ feelings. Finally, users can get an AI-generated message based on their recent d
 ### Settings Screen
 <img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/SettingsView.png" width="100%"/>
 
-### No Internet Connection Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/NoInternetView.png" width="50%"/>
-
 ### Search Screen
 <img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/SearchView.png" width="100%"/>
