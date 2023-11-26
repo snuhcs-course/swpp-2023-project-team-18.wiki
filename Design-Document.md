@@ -29,10 +29,11 @@ v6 11/19 Update all class diagrams.
 | /api/writing/score/ |  | save a score of a day |  |  |
 | /api/writing/hashtags/ | get hashtags of a certain time period | save hashtags of a day |  |  |
 | /api/writing/emotions/ | get emotions of a certain time period | save an emotion of a day |  |  |
-| /api/search/contents | get stories and moments based on string match |  |  |  |
-| /api/search/hashtags | get stories and moments with a certain hashtag |  |  |  |
-| /api/search/hashtag-autocomplete | get hashtags based on string match |  |  |  |
-| /api/nudge | get a nudge for a certain day |  |  |  |
+| /api/writing/nudges/ | get the nudge for a certain day |  |  |  |
+| /api/writing/nudges/mark/ |  | mark a nudge as deleted |  |  |
+| /api/writing/search/contents/ | get stories and moments based on string match |  |  |  |
+| /api/writing/search/hashtags/ | get stories and moments with a certain hashtag |  |  |  |
+| /api/writing/search/hashtags/complete/ | get hashtags based on string match |  |  |  |
 
 ## Class diagram
 
