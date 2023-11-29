@@ -2,11 +2,11 @@
 
 ## Document  Revision History
 
-v1 10/08 First submission  
-v2 11/07 Update user stories  
-v3 11/09 Remove a user story on search feature and add a user story on calendar  
-v4 11/16 Update a user story on nudge feature - add a word "intermittently"  
-v5 11/19 Update Statistics and Search screen. Add Nudge screen.
+* v1 10/08 First submission  
+* v2 11/07 Update user stories  
+* v3 11/09 Remove a user story on search feature and add a user story on calendar  
+* v4 11/16 Update a user story on nudge feature - add a word "intermittently"  
+* v5 11/19 Update Statistics and Search screen. Add Nudge screen.
 
 ## Project Abstract
 
@@ -92,7 +92,7 @@ feelings. Finally, users can get an AI-generated message based on their recent d
     - Given the user has written stories in last few days
     - When the user turns on the application for the first time during the day
     - Then the user may see the message displayed.
-- As a user who wants to restropect past records, I can navigate through past diaries so that I can access appropriate records.
+- As a user who wants to retropect past records, I can navigate through past diaries so that I can access appropriate records.
     - Scenario: The user wants to find past diaries.
     - Given the user has written diaries in the past
     - When the user presses the selected day in the calendar
@@ -105,15 +105,8 @@ feelings. Finally, users can get an AI-generated message based on their recent d
 - ***AI response latency***: It shouldn't take longer than 30 seconds for a user to enter a moment and receive a response from the AI.
 
 ## User interface Requirements
-[figma](https://www.figma.com/file/BQpD6rMiknUFgE39LgQZBQ/Moment?type=design&node-id=0%3A1&mode=design&t=8O55WNhd2SbNtOFI-1)
-### Calendar Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/CalendarView.png" width="80%"/>
-
-### Menu Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/MenuView.png" width="100%"/>
-
-### Statistics Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/StatView.png" width="100%"/>
+### Register & Login Screen
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/LoginView.png" width="100%"/>
 
 ### Moment Writing Screen
 <img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/MomentWriteView.png" width="100%"/>
@@ -121,14 +114,20 @@ feelings. Finally, users can get an AI-generated message based on their recent d
 ### Finish Day Screen
 <img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/FinishDayView.png" width="100%"/>
 
-### Login Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/LoginView.png" width="100%"/>
+### Nudge Screen
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/NudgeView.png" width="50%"/>
 
-### Settings Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/SettingsView.png" width="100%"/>
+### Menu Screen
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/MenuView.png" width="100%"/>
+
+### Calendar Screen
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/CalendarView.png" width="80%"/>
+
+### Statistics Screen
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/StatView.png" width="100%"/>
 
 ### Search Screen
 <img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/SearchView.png" width="100%"/>
 
-### Nudge Screen
-<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/NudgeView.png" width="50%"/>
+### User Info Screen
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/SettingsView.png" width="100%"/>
