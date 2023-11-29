@@ -1,12 +1,13 @@
 # Design Document
 
 ## Document Revision History
-v1 10/08 First submission  
-v2 10/21 Revise API structure, backend class diagram, and frontend class diagram  
-v3 11/5 Revise API structure, backend class diagram, front diagram. Add testing plans  
-v4 11/15 Add a user test plan  
-v5 11/16 Update external libraries (TagCloud & Jamo). Update API URIs to match current status (remove API for emotion search & change hashtag and content search URIs to plural). Update user test plan by adding more specific details.  
-v6 11/19 Update all class diagrams. 
+* **v1 10/08** First submission  
+* **v2 10/21** Revise API structure, backend class diagram, and frontend class diagram  
+* **v3 11/5** Revise API structure, backend class diagram, front diagram. Add testing plans  
+* **v4 11/15** Add a user test plan  
+* **v5 11/16** Update external libraries (TagCloud & Jamo). Update API URIs to match current status (remove API for emotion search & change hashtag and content search URIs to plural). Update user test plan by adding more specific details.  
+* **v6 11/19** Update all class diagrams.
+* **v7 11/29** Update API documents and some class diagrams. 
 
 ## System Architecture
 
@@ -41,7 +42,7 @@ v6 11/19 Update all class diagrams.
 This is whole class diagram on our project.
 
 #### Blueprint
-![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/frontend%20(4).drawio.png)
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/frontend%20(5).drawio.png)
 
 #### Login-Register view simple structure
 _Omitted UI states, ViewModelFactory and other unnecessary classes_
@@ -51,7 +52,7 @@ _Omitted UI states, ViewModelFactory and other unnecessary classes_
 #### Write view simple structure
 _Omitted UI states, ViewModelFactory and other unnecessary classes_
 
-![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/WriteView%20(4).drawio.png)
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/WriteView%20(5).drawio.png)
 
 #### Month view simple structure
 _Omitted UI states, ViewModelFactory and other unnecessary classes_
@@ -63,13 +64,18 @@ _Omitted UI states, ViewModelFactory and other unnecessary classes_
 
 ![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/SearchView%20(4).drawio.png)
 
+#### User info view simple structure
+_Omitted UI states, ViewModelFactory and other unnecessary classes_
+
+![frontend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/UserInfoView%20(5).drawio.png)
+
 ### Backend
-_Omitted the model relations part. Refer to the E-R diagram for model relations._  
-_Completed classes are colored red._
-![backend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/backend%20(4).drawio.png)
+_Omitted the model relations part. Refer to the E-R diagram for model relations._
+
+![backend_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/backend%20(5).drawio.png)
 
 ### Database
-![er_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/er.drawio.png)
+![er_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/er%20(5).drawio.png)
 
 ## External Libraries
 |Library|Description|
