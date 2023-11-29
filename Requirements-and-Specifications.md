@@ -7,6 +7,7 @@
 * v3 11/09 Remove a user story on search feature and add a user story on calendar  
 * v4 11/16 Update a user story on nudge feature - add a word "intermittently"  
 * v5 11/19 Update Statistics and Search screen. Add Nudge screen.
+* v6 11/29 Update UI design figures.
 
 ## Project Abstract
 
