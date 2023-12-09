@@ -103,7 +103,7 @@ _Omitted the model relations part. Refer to the E-R diagram for model relations.
     - Frontend : Visibility, operations, and contents of buttons and text fields 
     - Backend : API calls
 
-### **User Test** ###
+### **User Study** ###
 
 - **Objective:** To check the increase in the number and quality of diary writing experiences after using this application
 - **Method:** Deployment study of 1 week (excluding weekends)
@@ -116,3 +116,15 @@ _Omitted the model relations part. Refer to the E-R diagram for model relations.
     - User satisfaction with AI responses (rated with 5 point Likert scale in the second survey)
     - User satisfaction with nudges (rated with 5 point Likert scale in the second survey)
 - **Goal:** over 30% of increase rate
+
+### **Testing Result** ###
+**Frontend**: Implement test classes are listed
+
+|  |  |
+|---|---|
+| **unit test:<br>API call** | * LoginViewModelTest<br>* RegisterViewModelTest<br>* TodayViewModelTest<br>* DailyViewModelTest<br>* GetStoryUseCaseTest<br>* SaveScoreUseCaseTest<br>* MonthViewModelTest<br>* SearchViewModelTest<br>* StatViewModelTest<br>* UserInfoViewModelTest |
+| **unit test:<br>utilities** | * CalendarUtilsTest<br>* EmotionMapTest<br>* TimeConverterTest |
+| **UI test** | * LoginRegisterActivityTest<br>* LoginActivityTest<br>* RegisterActivityTest<br>* WriteViewFragmentTest<br>* MonthViewFragmentTest<br>* SearchViewFragmentTest<br>* StatViewFragmentTest<br>* UserInfoViewFragmentTest |
+
+**Backend**: Overall test coverage of **97%**  
+![backend_coverage]()
