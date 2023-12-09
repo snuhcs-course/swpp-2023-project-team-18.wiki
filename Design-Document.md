@@ -122,9 +122,9 @@ _Omitted the model relations part. Refer to the E-R diagram for model relations.
 
 |  |  |
 |---|---|
-| **unit test:<br>API call** | * LoginViewModelTest<br>* RegisterViewModelTest<br>* TodayViewModelTest<br>* DailyViewModelTest<br>* GetStoryUseCaseTest<br>* SaveScoreUseCaseTest<br>* MonthViewModelTest<br>* SearchViewModelTest<br>* StatViewModelTest<br>* UserInfoViewModelTest |
-| **unit test:<br>utilities** | * CalendarUtilsTest<br>* EmotionMapTest<br>* TimeConverterTest |
-| **UI test** | * LoginRegisterActivityTest<br>* LoginActivityTest<br>* RegisterActivityTest<br>* WriteViewFragmentTest<br>* MonthViewFragmentTest<br>* SearchViewFragmentTest<br>* StatViewFragmentTest<br>* UserInfoViewFragmentTest |
+| **unit test:<br>API call** | <ul><li>LoginViewModelTest</li><li>RegisterViewModelTest</li><li>TodayViewModelTest</li><li>DailyViewModelTest</li><li>GetStoryUseCaseTest</li><li>SaveScoreUseCaseTest</li><li>MonthViewModelTest</li><li>SearchViewModelTest</li><li>StatViewModelTest</li><li>UserInfoViewModelTest</li></ul> |
+| **unit test:<br>utilities** | <ul><li>CalendarUtilsTest</li><li>EmotionMapTest</li><li>TimeConverterTest</li></ul> |
+| **UI test** | <ul><li>LoginRegisterActivityTest</li><li>LoginActivityTest</li><li>RegisterActivityTest</li><li>WriteViewFragmentTest</li><li>MonthViewFragmentTest</li><li>SearchViewFragmentTest</li><li>StatViewFragmentTest</li><li>UserInfoViewFragmentTest</li></ul> |
 
 **Backend**: Overall test coverage of **97%**  
 ![backend_coverage]()
