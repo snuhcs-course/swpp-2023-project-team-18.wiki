@@ -12,7 +12,7 @@
 ## System Architecture
 
 
-![systemarchitecture](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/systemarchitecture.png)
+![systemarchitecture](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/system_architecture_final.png)
 
 ## API
 
@@ -118,7 +118,7 @@ _Omitted the model relations part. Refer to the E-R diagram for model relations.
 - **Goal:** over 30% of increase rate
 
 ### **Testing Result** ###
-**Frontend**: Implement test classes are listed
+**Frontend**: Implemented test classes are listed
 
 |  |  |
 |---|---|
