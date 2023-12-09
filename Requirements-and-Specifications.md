@@ -8,6 +8,7 @@
 * v4 11/16 Update a user story on nudge feature - add a word "intermittently"  
 * v5 11/19 Update Statistics and Search screen. Add Nudge screen.
 * v6 11/29 Update UI design figures.
+* v7 12/09 Add references for other competitive apps.
 
 ## Project Abstract
 
@@ -36,7 +37,7 @@ feelings. Finally, users can get an AI-generated message based on their recent d
 
 ## Competitive Landscape
 
-|  | 하루콩 | 답다 | 모먼트 (Ours) |
+|  | [하루콩](https://play.google.com/store/apps/details?id=com.bluesignum.bluediary&hl=ko&gl=US) | [답다](https://play.google.com/store/apps/details?id=com.lguplus.macaring&hl=en_US) | 모먼트 (Ours) |
 | --- | --- | --- | --- |
 | AI response | X | O | O |
 | real-time AI response | X | X | O |
