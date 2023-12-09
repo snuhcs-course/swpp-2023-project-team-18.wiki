@@ -127,4 +127,4 @@ _Omitted the model relations part. Refer to the E-R diagram for model relations.
 | **UI test** | <ul><li>LoginRegisterActivityTest</li><li>LoginActivityTest</li><li>RegisterActivityTest</li><li>WriteViewFragmentTest</li><li>MonthViewFragmentTest</li><li>SearchViewFragmentTest</li><li>StatViewFragmentTest</li><li>UserInfoViewFragmentTest</li></ul> |
 
 **Backend**: Overall test coverage of **97%**  
-![backend_coverage]()
+![backend_coverage](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/coverage.png)
