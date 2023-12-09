@@ -13,7 +13,7 @@
 ## System Architecture
 
 
-![systemarchitecture](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/system_architecture_final.png)
+![systemarchitecture](https://github.com/snuhcs-course/swpp-2023-project-team-18/blob/main/docs/images/systemarchitecturefinal.png)
 
 ## API
 
