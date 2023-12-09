@@ -8,6 +8,7 @@
 * **v5 11/16** Update external libraries (TagCloud & Jamo). Update API URIs to match current status (remove API for emotion search & change hashtag and content search URIs to plural). Update user test plan by adding more specific details.  
 * **v6 11/19** Update all class diagrams.
 * **v7 11/29** Update API documents and some class diagrams. 
+* **v8 12/09** Update architecture diagram and testing results.
 
 ## System Architecture
 
@@ -117,7 +118,7 @@ _Omitted the model relations part. Refer to the E-R diagram for model relations.
     - User satisfaction with nudges (rated with 5 point Likert scale in the second survey)
 - **Goal:** over 30% of increase rate
 
-### **Testing Result** ###
+### **Testing Results** ###
 **Frontend**: Implemented test classes are listed
 
 |  |  |
